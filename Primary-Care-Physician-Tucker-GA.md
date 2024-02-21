@@ -1,0 +1,1 @@
+Find a trusted **[Primary Care Physician Tucker GA](https://northlakeurgentcare.com/)** at Northlake Urgent Care for personalized, comprehensive healthcare services tailored to your needs.
