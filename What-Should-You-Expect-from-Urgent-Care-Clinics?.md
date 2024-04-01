@@ -1,0 +1,1 @@
+The urgent care center is an ideal choice if you need immediate attention for minor medical issues, lab work, and vaccination. **[Primary Care Physician Tucker GA](https://northlakeurgentcar.wixsite.com/northlake-urgent-car/post/what-should-you-expect-from-urgent-care-clinics)** has been a staple in outpatient healthcare for more than two decades.
