@@ -1,0 +1,1 @@
+**[Work-Related Injuries](https://northlakeurgentcar.wixsite.com/northlake-urgent-car/post/how-to-avoid-work-related-injuries)** are those that occur in a work environment. It can be your workplace or where the employees are working for the organization. For any emergencies and advice, the employer can send the injured to urgent care centers.
