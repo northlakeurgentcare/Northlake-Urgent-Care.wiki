@@ -1,0 +1,1 @@
+Ensuring a proper drug test is done with the help of **[Emory Urgent Care Tucker, GA](https://www.tumblr.com/northlakeurgentcare/750718942842142720/top-3-reasons-why-employment-drug-screening-is-a)** will help you reduce the number of absentees at work due to lost productivity caused by excess drug usage.
