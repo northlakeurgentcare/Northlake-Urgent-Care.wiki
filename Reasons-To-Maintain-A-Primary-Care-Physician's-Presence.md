@@ -1,0 +1,1 @@
+The **[Primary Care Physician](https://northlakeurgentcar.wixsite.com/northlake-urgent-car/post/reasons-to-maintain-a-primary-care-physician-s-presence)** may play the gatekeeper role by documenting a patient's drug regimen, including any changes in Rapid Covid Testing Tucker GA or dose that may increase the risk of adverse effects.
